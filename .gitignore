@@ -1,0 +1,6 @@
+/dist/
+gschemas.compiled
+*.zip
+*.log
+.env
+.DS_Store

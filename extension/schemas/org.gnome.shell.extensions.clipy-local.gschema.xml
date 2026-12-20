@@ -1,0 +1,7 @@
+<schemalist>
+ <schema id="org.gnome.shell.extensions.clipy-local" path="/org/gnome/shell/extensions/clipy-local/">
+  <key name="clipy-history" type="as"><default>['&lt;Alt&gt;v']</default></key>
+  <key name="plain" type="b"><default>true</default></key>
+  <key name="auto" type="b"><default>true</default></key>
+ </schema>
+</schemalist>
