@@ -35,3 +35,7 @@
 ## 许可
 
 采用 [GNU GPL v3.0](LICENSE)（GPL-3.0-only）。本项目未打包原版 Clipy 的代码或图标。[上游 MIT 许可](https://github.com/Clipy/Clipy/blob/master/LICENSE)适用于原 macOS 项目。
+
+## 体验测试版
+
+`beta` 分支增加搜索、收藏、常用片段、图片历史及可选的本地持久化。详见[更新记录](CHANGELOG.md)。回退前先在测试版关闭持久化，再运行 `git switch main && ./install.sh`，注销后重新登录。稳定版忽略测试版设置。

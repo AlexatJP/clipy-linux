@@ -35,3 +35,7 @@ Run `gnome-extensions uninstall clipy@local`. This does not erase saved settings
 ## License
 
 [GNU GPL v3.0 only](LICENSE) (GPL-3.0-only). No upstream Clipy code or artwork is bundled. The [upstream MIT license](https://github.com/Clipy/Clipy/blob/master/LICENSE) applies to the original macOS project.
+
+## Try the beta
+
+The `beta` branch adds search, favorites, snippets, image history and optional local storage. See [changes](CHANGELOG.md). To return to stable, turn off persistence in the beta first, then run `git switch main && ./install.sh` and sign out and back in. The stable version ignores beta settings.
