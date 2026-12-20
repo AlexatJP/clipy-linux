@@ -1,1 +1,1 @@
-{"uuid":"clipy@local","name":"Clipy Local","description":"纯文本剪贴板历史 · Alt+V · 非官方 Linux 版","shell-version":["50"],"settings-schema":"org.gnome.shell.extensions.clipy-local","version":1}
+{"uuid":"clipy@local","name":"Clipy Local","description":"文本与图片剪贴板历史 · Alt+V · 非官方 Linux 版","shell-version":["50"],"settings-schema":"org.gnome.shell.extensions.clipy-local","version":3}

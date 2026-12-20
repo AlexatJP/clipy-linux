@@ -4,7 +4,13 @@
 
 A GNOME Shell 50 clipboard manager inspired by [Clipy for macOS](https://github.com/Clipy/Clipy). This independent implementation uses the GNOME top bar and has a Chinese interface. It is unaffiliated with the original project.
 
-**Stable · v1.0.0** — Keep 30 recent text clips in memory. History is lost when the extension stops.
+**Beta · v3.0.0-beta.1** — Use the main branch for stable v1.0.0.
+
+Press / in the menu to search history, favorites and snippets. Enter selects the first result. Click ☆ to save a short text clip. Open 设置与常用片段 to manage groups and multiline snippets. Saving the same name in the same group overwrites the entry.
+
+History holds 10–90 entries subject to size limits. PNG, JPEG and WebP images stay in memory (8 MiB each, 32 MiB total). Image handling is experimental. An earlier prototype crashed a headless test session. The replacement reader passed a PNG round trip, but has limited testing.
+
+**Privacy** — Favorites and snippets are stored as plaintext in GSettings. Text history persistence is off by default. When enabled it writes plaintext to `$XDG_DATA_HOME/clipy-local/history.json` (normally `~/.local/share/clipy-local/history.json`). Disable it to delete that file before uninstalling. Clear favorites and delete saved snippets separately. Clearing history does not erase the system clipboard.
 
 ## Install
 

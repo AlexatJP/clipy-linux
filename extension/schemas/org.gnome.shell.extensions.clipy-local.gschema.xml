@@ -3,5 +3,10 @@
   <key name="clipy-history" type="as"><default>['&lt;Alt&gt;v']</default></key>
   <key name="plain" type="b"><default>true</default></key>
   <key name="auto" type="b"><default>true</default></key>
+  <key name="persist" type="b"><default>false</default></key>
+  <key name="images" type="b"><default>true</default></key>
+  <key name="limit" type="i"><range min="10" max="90"/><default>30</default></key>
+  <key name="favorites" type="as"><default>[]</default></key>
+  <key name="snippets" type="as"><default>[]</default></key>
  </schema>
 </schemalist>
